@@ -27,7 +27,7 @@ Ustozning ko'rsatmasiga asosan loyiha har bir amaliy mashg'ulotda bosqichma-bosq
 | **1-Amaliy ish** | **HTML5 semantikasi va CSS3 asoslari**<br>• Matn, ro'yxat, havola va atamalar teglari<br>• Tashqi CSS fayl, ranglar, shriftlar, selektorlar | ✅ **BAJARILDI** | `amaliy-01/index.html`<br>`amaliy-01/batafsil.html`<br>`amaliy-01/css/style.css` |
 | **2-Amaliy ish** | **Jadval, Forma, Media, Blok modeli, Pozitsiyalash va Flexbox**<br>• Ta'riflar jadvali (`<table>`, `colspan`, `rowspan`)<br>• Sinov testiga ariza formasi (`<form>`, 9 xil input turi)<br>• Media (`<figure>`, `<video controls>`, Google Maps `<iframe>`)<br>• Sticky nav, absolute badge, fixed tugma va Flexbox maket | ✅ **BAJARILDI** | `amaliy-02/index.html`<br>`amaliy-02/batafsil.html`<br>`amaliy-02/aloqa.html`<br>`amaliy-02/css/style.css`<br>`amaliy-02/rasmlar/` |
 | **3-Amaliy ish** | **CSS Maket va Moslashuvchanlik (Responsive Design)**<br>• Flexbox va CSS Grid orqali zamonaviy joylashuv<br>• Smartfon va planshetlar uchun Media Queries | ⏳ Rejada | `amaliy-03/` |
-| **4-Amaliy ish** | **JavaScript bilan Jonlantirish**<br>• Jonli so'z sanagich (Writing word counter)<br>• Audio pleyer boshqaruvi va interaktiv test tizimi | ⏳ Rejada | `amaliy-04/` |
+| **4-Amaliy ish** | **Semestr loyihasini JavaScript bilan jonlantirish**<br>• Massivlar va obyektlar, map/filter/reduce/sort/find<br>• Dinamik DOM (createElement), qidiruv, filtr, saralash<br>• Modal oyna, event delegation, forma tekshiruvi, tungi rejim | ✅ **BAJARILDI** | `amaliy-04/index.html`<br>`amaliy-04/katalog.html`<br>`amaliy-04/aloqa.html`<br>`amaliy-04/js/`<br>`amaliy-04/README.md` |
 | **5-Amaliy ish** | **Backend va Ma'lumotlar Bazasi**<br>• Foydalanuvchi ma'lumotlarini saqlash<br>• Loyihani internetga (GitHub Pages / Vercel) joylashtirish | ⏳ Rejada | `amaliy-05/` |
 
 ---
@@ -39,6 +39,9 @@ web-dasturlash/
 ├── README.md                 ← Loyiha rejasi, bajargan ishlar va himoya savollari
 ├── 1-amaliy-ish.pdf          ← 1-amaliy ish topshiriq sharti
 ├── 2-amaliy-ish.pdf          ← 2-amaliy ish topshiriq sharti
+├── variant-4.js              ← 4-variant JavaScript amaliy algoritmlar yechimi va testlari
+├── variant-4.html            ← 4-variant algoritmlarining interaktiv vizual sinov sahifasi
+├── server.mjs                ← Loyihani mahalliy serverda yurgizish (Node.js)
 ├── amaliy-01/                ← 1-Amaliy ish fayllari
 │   ├── index.html
 │   ├── batafsil.html
@@ -142,3 +145,37 @@ web-dasturlash/
     *Javob:*  
     * `name` atributi — forma ma'lumotlari serverga jo'natilganda har bir kiritilgan qiymatni aniqlash uchun kalit (key-value: `talaba_ism=Azizbek`) vazifasini bajaradi. `name` ko'rsatilmagan input qiymati serverga yuborilmaydi.  
     * `label` dagi `for` atributi — kiritish maydonining (`input`, `select`, `textarea`) `id` atributiga bog'lanadi. Bu foydalanuvchiga matnni (label) bosganda ham kursor avtomatik tegishli maydonga tushishini ta'minlaydi va nogironligi bo'lgan shaxslar uchun ekran o'quvchilarini to'g'ri ishlashini kafolatlaydi.
+
+---
+
+## 💻 6. JavaScript Algoritmik Topshiriqlari (4-variant)
+
+* **Talaba:** Durdimatov Mansur Didar o‘g‘li  
+* **Guruh:** 941-24  
+* **Variant:** 4-variant  
+* **Fayllar:** `variant-4.js` (algoritmlar va test runner) hamda `variant-4.html` (interaktiv vizual interfeys)
+
+### Masalalar sharhi:
+1. **`palindromSon(n)` [Sonlar / Oson]:**
+   * Musbat butun son chapdan ham, o‘ngdan ham bir xil o‘qilsa `true`, aks holda `false`.
+   * **Talab:** Satrga aylantirmasdan, faqat arifmetik amallar (`% 10`, `Math.floor(n / 10)`) orqali teskari son hosil qilinadi.
+2. **`kattaHarflarSoni(s)` [Satrlar / Oson]:**
+   * Berilgan satrdagi katta lotin harflari (`A` - `Z`) sonini aniqlash.
+3. **`musbatlarSoni(arr)` [Massivlar / Oson]:**
+   * Sonlar massividagi musbat (`> 0`) sonlar sonini qaytarish (0 musbat emas).
+4. **`kartaRaqamiTekshir(raqam)` [Satrlar va sonlar / O'rtacha]:**
+   * Bank karta raqamini xalqaro **Luhn algoritmi (Mod 10)** bilan tekshirish.
+   * O‘ngdan boshlab har ikkinchi raqam 2 ga ko‘paytiriladi, agar natija > 9 bo‘lsa 9 ayiriladi. Barcha raqamlar yig‘indisi 10 ga bo‘linsa `true`.
+5. **`transponirla(matritsa)` [Massivlar va obyektlar / O'rtacha]:**
+   * Ikki o‘lchovli matritsaning satrlari va ustunlari o‘rnini almashtirib (transponirlab) yangi matritsa qaytarish.
+
+### Qanday ishga tushiriladi?
+```bash
+# Terminalda testlarni tekshirish:
+node variant-4.js
+
+# Brauzerda vizual interfeysni ochish:
+# server.mjs ishga tushirilgan bo'lsa: http://localhost:3000/variant-4.html
+# yoki to'g'ridan-to'g'ri variant-4.html faylini brauzerda ochish mumkin.
+```
+

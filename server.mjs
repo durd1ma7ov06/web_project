@@ -52,6 +52,10 @@ const server = http.createServer((req, res) => {
 
 server.listen(PORT, () => {
     console.log(`Server ishga tushdi: http://localhost:${PORT}`);
+    console.log(`4-variant (JS algoritmlar): http://localhost:${PORT}/variant-4.html`);
+    console.log(`4-amaliy ish (Katalog): http://localhost:${PORT}/amaliy-04/katalog.html`);
+    console.log(`4-amaliy ish (Bosh sahifa): http://localhost:${PORT}/amaliy-04/index.html`);
+    console.log(`4-amaliy ish (Forma): http://localhost:${PORT}/amaliy-04/aloqa.html`);
     console.log(`2-amaliy ish: http://localhost:${PORT}/amaliy-02/index.html`);
     console.log(`Batafsil: http://localhost:${PORT}/amaliy-02/batafsil.html`);
     console.log(`Forma (Aloqa): http://localhost:${PORT}/amaliy-02/aloqa.html`);
