@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IELTIX — Xorazm va butun O'zbekiston yoshlari uchun sun'iy intellekt (AI) asosidagi IELTS va Milliy BBM imtihonlariga tayyorgarlik platformasi.">
+    <title>IELTIX — Sun'iy Intellekt Asosidagi Imtihon Platformasi (4-Amaliy ish)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="yuqoriga">
+
+    <!-- A1 & B5 & B8. Yagona semantik header va sticky flexbox navigatsiya -->
+    <header>
+        <nav class="bosh-navigatsiya">
+            <a href="index.html" class="loyiha-logotip">
+                <strong>IELTIX</strong><span>.AI</span>
+            </a>
+
+            <!-- Mobil menyu uchun Hamburger tugmasi (Tanlov 1) -->
+            <button class="hamburger-tugma" id="hamburger-tugma" aria-label="Menyuni ochish yoki yopish" aria-expanded="false">
+                <span class="hamburger-chiziq"></span>
+                <span class="hamburger-chiziq"></span>
+                <span class="hamburger-chiziq"></span>
+            </button>
+
+            <!-- Menyu ro'yxati -->
+            <ul class="menyu-royxati" id="asosiy-menyu">
+                <li><a href="index.html" class="faol-sahifa">Bosh sahifa</a></li>
+                <li><a href="katalog.html">Kurslar Katalogi</a></li>
+                <li><a href="aloqa.html" class="nav-ariza-tugma">Sinov testiga yozilish &rarr;</a></li>
+            </ul>
+
+            <!-- O'ng amallar (Sevimlilar va Tungi rejim) -->
+            <div class="nav-ong-amallar">
+                <button type="button" class="btn-sevimlilar-ochish" id="sevimlilar-ochish-btn" title="Tanlangan sevimlilar ro'yxati">
+                    ❤️ Sevimlilar <span class="sevimlilar-soni-belgi">0</span>
+                </button>
+                <button type="button" class="btn-tema" id="tema-almashtirgich" title="Rejimni almashtirish">
+                    🌙 Tungi rejim
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="asosiy-kontent">
+        <!-- Sahifaning yagona H1 sarlavhasi -->
+        <h1>IELTIX — Sun'iy Intellekt Asosidagi Xalqaro va Milliy Imtihonlar Platformasi</h1>
+
+        <p class="kirish-matni">
+            Zamonaviy dunyoda <strong>ingliz tilini puxta egallash</strong> va xalqaro sertifikatlarga ega bo'lish har bir yosh mutaxassis uchun global imkoniyatlar eshigini ochadi. Biroq sifatli repetitorlik xizmatlarining qimmatligi va hududlardagi ta'lim tengsizligi ko'plab iqtidorli yoshlar uchun to'siq bo'lib qolmoqda. <mark>IELTIX platformasi</mark> ushbu global muammoga ilg'or <em>sun'iy intellekt</em> texnologiyalari yordamida innovatsion yechim taqdim etadi.
+        </p>
+
+        <!-- B11. Flexbox bilan gorizontal va vertikal to'liq markazlashtirilgan element -->
+        <div class="markaziy-banner">
+            <p>
+                🚀 <strong>UrDU talabalari va abituriyentlar diqqatiga:</strong> 4-amaliy ish doirasida yangi <a href="katalog.html" style="color:#ffffff; text-decoration: underline;">Interaktiv Kurslar Katalogi</a> ishga tushirildi!
+            </p>
+        </div>
+
+        <blockquote class="shior-iqtibos">
+            "Bizning oliy maqsadimiz — chekka qishloqdagi talaba ham jahon standartidagi <abbr title="International English Language Testing System">IELTS</abbr> va <abbr title="Bilim va Malakalarni Baholash Agentligi">BBM</abbr> imtihonlariga o'z uyidan turib, arzon va samarali tayyorlana olishidir."
+        </blockquote>
+
+        <!-- Yangi Katalogga Yo'naltiruvchi Maxsus Blok -->
+        <section class="banner-katalog-taklif" style="background: linear-gradient(135deg, #1e293b, #0f172a); border-radius: 12px; padding: 28px; color: #fff; margin: 30px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+            <div>
+                <h2 style="color: #ff7a00; margin: 0 0 10px 0;">🎯 Yangi: Interaktiv Kurslar Katalogi (DOM & JS)</h2>
+                <p style="margin: 0; color: #cbd5e1; max-width: 600px;">
+                    Massivdagi 12 ta boy kurslar, jonli qidiruv, dinamik filtr, saralash, "reduce" orqali hisoblangan statistika va batafsil modal oynasini sinab ko'ring!
+                </p>
+            </div>
+            <a href="katalog.html" class="tugma-havola" style="background-color: #2563eb; color: #fff; padding: 14px 24px; font-weight: 700; border-radius: 8px;">Katalogga O'tish &rarr;</a>
+        </section>
+
+        <!-- A2. Section va Article tuzilmasi -->
+        <section id="afzalliklar-bolimi">
+            <h2>Platformaning Asosiy O'quv Yo'nalishlari va Rejalari</h2>
+            <p>
+                Platformamiz orqali har bir foydalanuvchi o'z bilim darajasini Yevropa umumiy til mezonlari bo'yicha <abbr title="Common European Framework of Reference for Languages">CEFR</abbr> B<sub>1</sub> darajadan C<sub>2</sub> darajagacha bosqichma-bosqich oshirib borishi mumkin. Quyidagi kartalar orqali o'zingizga mos ta'lim yo'nalishini tanlashingiz mumkin:
+            </p>
+
+            <!-- B9 & B3 & B6. Flexbox kartalar qatori, flex-wrap, absolute belgi -->
+            <div class="kartalar-qatori">
+                <!-- 1-Karta: Standart -->
+                <article class="karta">
+                    <h3>Standart Reja</h3>
+                    <div class="karta-narx">150 000 so'm <small>/ oy</small></div>
+                    <p>Mustaqil o'rganuvchilar va bazaviy bilimga ega talabalar uchun mo'ljallangan.</p>
+                    <ul class="karta-royxat">
+                        <li>Kunlik 30 ta yangi so'z (SRS tizimi)</li>
+                        <li>Grammatika va Reading testlari</li>
+                        <li>Haftalik 1 ta Listening audiosi</li>
+                        <li>Avtomatik xatolarni ko'rsatish</li>
+                    </ul>
+                    <a href="aloqa.html" class="tugma-havola">Tanlash va Ro'yxatdan o'tish</a>
+                </article>
+
+                <!-- 2-Karta: Ommabop -->
+                <article class="karta karta-maxsus">
+                    <span class="karta-belgi">Eng Ommabop</span>
+                    <h3>Intensiv AI Reja</h3>
+                    <div class="karta-narx">280 000 so'm <small>/ oy</small></div>
+                    <p>Qisqa muddatda 7.0+ ball olishni maqsad qilgan iqtidorli talabalar uchun maxsus.</p>
+                    <ul class="karta-royxat">
+                        <li><strong>Foxy AI Speaking Arena</strong> bilan 24/7 jonli muloqot</li>
+                        <li>Writing Task 1 va Task 2 insholarini soniyada tekshirish</li>
+                        <li>Har shanba to'liq Cambridge Mock imtihoni</li>
+                        <li>Shaxsiy kamchiliklar xaritasi va diagnostika</li>
+                    </ul>
+                    <a href="aloqa.html" class="tugma-havola">Tanlash va Ro'yxatdan o'tish</a>
+                </article>
+
+                <!-- 3-Karta: VIP Mentor -->
+                <article class="karta">
+                    <h3>VIP AI + Mentor</h3>
+                    <div class="karta-narx">450 000 so'm <small>/ oy</small></div>
+                    <p>Sun'iy intellekt baholashi va xalqaro 8.5+ ballik mentor shaxsiy nazorati.</p>
+                    <ul class="karta-royxat">
+                        <li>Intensiv rejaning barcha imkoniyatlari</li>
+                        <li>Haftada 2 marta mentor bilan jonli Zoom tahlili</li>
+                        <li>TRF natijasi bo'yicha rasmiy kafolat</li>
+                        <li>Xorijiy universitetlarga ariza topshirish maslahati</li>
+                    </ul>
+                    <a href="aloqa.html" class="tugma-havola">Tanlash va Ro'yxatdan o'tish</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- A10. Figure + Figcaption ichida rasm, mazmunli alt -->
+        <section id="vizual-media">
+            <h2>IELTIX AI O'quv Muhiti va Foydalanuvchilar Natijalari</h2>
+            <p>
+                Platformamiz orqali shug'ullanayotgan talabalar real vaqt rejimida sun'iy intellekt tomonidan tahlil qilingan xatoliklar va tavsiyalarni o'rganmoqdalar:
+            </p>
+
+            <div class="media-bloklar-qatori">
+                <figure class="media-element">
+                    <img src="rasmlar/talabalar-mashgulot.jpg" alt="UrDU talabalarining kompyuter xonasida IELTIX platformasidan foydalanib test yechish jarayoni" width="600" height="400" loading="lazy">
+                    <figcaption>1-Rasm: Urganch davlat universiteti talabalari IELTIX tizimida Reading va Listening topshiriqlarini bajarmoqda.</figcaption>
+                </figure>
+
+                <figure class="media-element">
+                    <img src="rasmlar/suniy-intellekt-tahlili.jpg" alt="Foxy AI sun'iy intellekti tomonidan foydalanuvchining Writing inshosiga qo'yilgan ballar va kamchiliklar tahlili ekrani" width="600" height="400" loading="lazy">
+                    <figcaption>2-Rasm: Foxy AI algoritmi tomonidan Writing Task 2 inshosi Cambridge rubrikasi bo'yicha baholandi.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 4-AMALIY: C QISM TANLOV 4: AKKORDEON (FAQ — KO'P BERILADIGAN SAVOLLAR) -->
+        <section class="akkordeon-bolimi" aria-labelledby="faq-sarlavha">
+            <h2 id="faq-sarlavha">❓ Ko'p Beriladigan Savollar (FAQ Akkordeon)</h2>
+            <p>IELTIX platformasi, dars jarayoni va to'lovlar bo'yicha eng ko'p so'raladigan savollarga javoblar:</p>
+
+            <div class="akkordeon-konteyner">
+                <!-- 1-Savol -->
+                <div class="akkordeon-element">
+                    <button type="button" class="akkordeon-sarlavha" aria-expanded="false">
+                        <span>Foxy AI repetitori bilan muloqot qanday amalga oshiriladi?</span>
+                        <span class="akkordeon-belgi">+</span>
+                    </button>
+                    <div class="akkordeon-kontent">
+                        <p>
+                            Siz mobil telefoningiz yoki noutbukingiz mikrofonidan foydalangan holda Foxy AI bilan real vaqtda jonli suhbat qurasiz. Tizim talaffuzingiz, urg'ularingiz, grammatik xatolaringiz va so'z boyligingizni xalqaro IELTS Speaking rubrikasi bo'yicha soniyalar ichida tahlil qilib, ekranda aniq ballni ko'rsatadi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2-Savol -->
+                <div class="akkordeon-element">
+                    <button type="button" class="akkordeon-sarlavha" aria-expanded="false">
+                        <span>Urganch davlat universiteti talabalariga qanday imtiyozlar bor?</span>
+                        <span class="akkordeon-belgi">+</span>
+                    </button>
+                    <div class="akkordeon-kontent">
+                        <p>
+                            UrDU talabalari barcha pullik kurslar va VIP rejalarga <strong>25% maxsus chegirma</strong> bilan yozilishlari mumkin. Shuningdek, dastlabki diagnostika testi va "Foxy AI Speaking Starter" moduli UrDU talabalari uchun butunlay bepul taqdim etiladi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3-Savol -->
+                <div class="akkordeon-element">
+                    <button type="button" class="akkordeon-sarlavha" aria-expanded="false">
+                        <span>Writing insholari qanchalik aniqlikda tekshiriladi?</span>
+                        <span class="akkordeon-belgi">+</span>
+                    </button>
+                    <div class="akkordeon-kontent">
+                        <p>
+                            Bizning AI modelimiz rasmiy Cambridge baholash mezonlari (Task Achievement, Coherence &amp; Cohesion, Lexical Resource, Grammatical Range and Accuracy) asosida o'qitilgan bo'lib, inshoingizdagi xatolarni 98% aniqlik bilan ko'rsatadi va ballni oshirish uchun eng maqbul akademik muqobillarni taklif qiladi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 4-Savol -->
+                <div class="akkordeon-element">
+                    <button type="button" class="akkordeon-sarlavha" aria-expanded="false">
+                        <span>Kurslarni qanday sotib olish yoki yozilish mumkin?</span>
+                        <span class="akkordeon-belgi">+</span>
+                    </button>
+                    <div class="akkordeon-kontent">
+                        <p>
+                            Kurslar katalogi sahifasida har bir kurs uchun "Batafsil ko'rish" tugmasini bosib kurs tafsilotlari bilan tanishishingiz va "Ushbu kursga yozilish" havolasi orqali yoki to'g'ridan-to'g'ri aloqa formasidan ro'yxatdan o'tishingiz mumkin.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sevimlilar Modali (Bosh sahifada ham ochiladi) -->
+    <div id="sevimlilar-modal" class="modal-parda yashirin" role="dialog" aria-modal="true" aria-labelledby="modal-sevimlilar-sarlavha">
+        <div class="modal-oyna">
+            <div class="modal-tepa">
+                <h3 id="modal-sevimlilar-sarlavha">❤️ Siz Tanlagan Sevimli Kurslar</h3>
+                <button type="button" class="modal-yopish-tugma" id="sevimlilar-yopish-btn" aria-label="Modalni yopish">&times;</button>
+            </div>
+            <div class="modal-ichki-kontent" id="sevimlilar-royxat-joyi">
+                <!-- JS orqali to'ldiriladi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Sahifa fiksatsiyalangan "Yuqoriga" tugmasi -->
+    <a href="#yuqoriga" class="yuqoriga-fixed-tugma" aria-label="Sahifa boshiga qaytish">&#8593;</a>
+
+    <!-- A1 & B10. Yagona semantik va Flexbox asosidagi footer -->
+    <footer>
+        <div class="footer-ichki">
+            <div class="footer-ustun">
+                <h4>IELTIX Ekotizimi</h4>
+                <p>
+                    Urganch davlat universiteti talabalari uchun yaratilgan sun'iy intellekt asosidagi imtihonlarga tayyorgarlik platformasi.
+                </p>
+            </div>
+            <div class="footer-ustun">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="katalog.html">Kurslar Katalogi</a></li>
+                    <li><a href="aloqa.html">Sinov testiga yozilish</a></li>
+                </ul>
+            </div>
+            <div class="footer-ustun">
+                <h4>Ishonch Markazi</h4>
+                <p>Urganch sh., Al-Xorazmiy 110</p>
+                <p>Tel: +998 (62) 228-80-00</p>
+                <p>Email: support@ieltix.uz</p>
+            </div>
+        </div>
+        <div class="footer-pastki">
+            <p>&copy; 2026 IELTIX. Barcha huquqlar himoyalangan. 4-Amaliy ish.</p>
+            <p>UrDU · Dasturiy injiniring kafedrasi</p>
+        </div>
+    </footer>
+
+    <!-- SKRIPTLAR -->
+    <script src="js/data.js"></script>
+    <script src="js/ui.js"></script>
+</body>
+</html>

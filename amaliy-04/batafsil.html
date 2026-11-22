@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IELTIX platformasining batafsil modullari, Foxy AI examiner, Urganch o'quv markazi va amaliy ish muallifi haqida to'liq ma'lumot.">
+    <title>IELTIX — Batafsil Ma'lumot va Muallif Haqida (4-Amaliy ish)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="yuqoriga">
+
+    <!-- A1 & B5 & B8. Yagona semantik header va sticky flexbox navigatsiya -->
+    <header>
+        <nav class="bosh-navigatsiya">
+            <a href="index.html" class="loyiha-logotip">
+                <strong>IELTIX</strong><span>.AI</span>
+            </a>
+
+            <!-- Mobil menyu uchun Hamburger tugmasi -->
+            <button class="hamburger-tugma" id="hamburger-tugma" aria-label="Menyuni ochish yoki yopish" aria-expanded="false">
+                <span class="hamburger-chiziq"></span>
+                <span class="hamburger-chiziq"></span>
+                <span class="hamburger-chiziq"></span>
+            </button>
+
+            <ul class="menyu-royxati" id="asosiy-menyu">
+                <li><a href="index.html">Bosh sahifa</a></li>
+                <li><a href="katalog.html">Kurslar Katalogi</a></li>
+                <li><a href="batafsil.html" class="faol-sahifa">Batafsil ma'lumot</a></li>
+                <li><a href="aloqa.html" class="nav-ariza-tugma">Sinov testiga yozilish &rarr;</a></li>
+            </ul>
+
+            <div class="nav-ong-amallar">
+                <button type="button" class="btn-sevimlilar-ochish" id="sevimlilar-ochish-btn" title="Tanlangan sevimlilar ro'yxati">
+                    ❤️ Sevimlilar <span class="sevimlilar-soni-belgi">0</span>
+                </button>
+                <button type="button" class="btn-tema" id="tema-almashtirgich" title="Rejimni almashtirish">
+                    🌙 Tungi rejim
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="asosiy-kontent">
+        <h1>IELTIX Tizimining Chuqurlashtirilgan Arxitekturasi va Modullari</h1>
+
+        <p class="kirish-matni">
+            Ushbu sahifada platformaning ichki imkoniyatlari, sun'iy intellektga tayangan baholash mezonlari, laboratoriya darslari va Urganch shahridagi talabalarga taqdim etilayotgan maxsus imtiyozlar bilan batafsil tanishishingiz mumkin. Platforma <strong>xalqaro ta'lim standartlari</strong> asosida ishlab chiqilgan bo'lib, o'quvchining har bir qadamini individual tahlil qiladi.
+        </p>
+
+        <blockquote class="shior-iqtibos">
+            "Sun'iy intellekt inson o'qituvchisini to'liq almashtirmaydi, biroq <abbr title="Artificial Intelligence">AI</abbr> texnologiyalaridan unumli foydalangan o'quvchi oddiy usulda o'rganuvchidan 3 barobar tezroq natijaga erishadi."
+        </blockquote>
+
+        <!-- A2. Section va Article bo'limlari -->
+        <section id="modullar-bolimi">
+            <h2>4 Asosiy Amaliy Ko'nikma Laboratoriyasi</h2>
+            <p>
+                Platformamiz xalqaro IELTS imtihonining 4 ta bo'limini qamrab olgan holda alohida ixtisoslashgan laboratoriyalardan tashkil topgan:
+            </p>
+
+            <div class="kartalar-qatori">
+                <!-- 1-Modul -->
+                <article class="karta">
+                    <h3>Foxy AI Speaking Arena</h3>
+                    <p>Ovoz to'lqinlarini real vaqtda tahlil qiluvchi innovatsion sun'iy intellekt suhbatdoshi.</p>
+                    <ul class="karta-royxat">
+                        <li>Talaffuz (Pronunciation) aniqligi tekshiruvi</li>
+                        <li>Grammatik tuzilmalar va pauzalar soni tahlili</li>
+                        <li>CEFR shkalasi bo'yicha tezkor ball qo'yish</li>
+                    </ul>
+                </article>
+
+                <!-- 2-Modul: Maxsus belgi -->
+                <article class="karta karta-maxsus">
+                    <span class="karta-belgi">Avtomatlashtirilgan</span>
+                    <h3>Writing Skills Lab</h3>
+                    <p>Task 1 (grafik va jadvallar tahlili) hamda Task 2 (insho) ishlarini xalqaro rubrika bo'yicha tekshirish.</p>
+                    <ul class="karta-royxat">
+                        <li>Leksik boylik (Lexical Resource) darajasi</li>
+                        <li>Mantiqiy bog'liqlik (Coherence &amp; Cohesion)</li>
+                        <li>Grammatik qatorlar va noaniqliklarni tuzatish</li>
+                    </ul>
+                </article>
+
+                <!-- 3-Modul -->
+                <article class="karta">
+                    <h3>Reading Practice Lab</h3>
+                    <p>Ilmiy va ommabop matnlarni tez o'qish (Skimming &amp; Scanning) texnikasini rivojlantirish ombori.</p>
+                    <ul class="karta-royxat">
+                        <li>Matndan noma'lum so'zlarni bitta bosishda tarjima qilish</li>
+                        <li>Shaxsiy Spaced Repetition (SRS) lug'at ombori</li>
+                        <li>Taymer asosidagi haqiqiy imtihon rejimi</li>
+                    </ul>
+                </article>
+
+                <!-- 4-Modul -->
+                <article class="karta">
+                    <h3>Listening Accent Hub</h3>
+                    <p>Har xil milliy aksentlardagi suhbatlar va radioeshittirishlar bazasi.</p>
+                    <ul class="karta-royxat">
+                        <li>Avstraliya, Britaniya, Amerika talaffuzlari</li>
+                        <li>Xatolarni daftarga qayd qilish monitoringi</li>
+                        <li>Audio tezligini (0.75x &mdash; 1.5x) sozlash</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sevimlilar Modali -->
+    <div id="sevimlilar-modal" class="modal-parda yashirin" role="dialog" aria-modal="true" aria-labelledby="modal-sevimlilar-sarlavha">
+        <div class="modal-oyna">
+            <div class="modal-tepa">
+                <h3 id="modal-sevimlilar-sarlavha">❤️ Siz Tanlagan Sevimli Kurslar</h3>
+                <button type="button" class="modal-yopish-tugma" id="sevimlilar-yopish-btn" aria-label="Modalni yopish">&times;</button>
+            </div>
+            <div class="modal-ichki-kontent" id="sevimlilar-royxat-joyi">
+                <!-- JS to'ldiradi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Sahifa fiksatsiyalangan "Yuqoriga" tugmasi -->
+    <a href="#yuqoriga" class="yuqoriga-fixed-tugma" aria-label="Sahifa boshiga qaytish">&#8593;</a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-ichki">
+            <div class="footer-ustun">
+                <h4>IELTIX Ekotizimi</h4>
+                <p>
+                    Urganch davlat universiteti talabalari uchun yaratilgan sun'iy intellekt asosidagi imtihonlarga tayyorgarlik platformasi.
+                </p>
+            </div>
+            <div class="footer-ustun">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="katalog.html">Kurslar Katalogi</a></li>
+                    <li><a href="aloqa.html">Sinov testiga yozilish</a></li>
+                </ul>
+            </div>
+            <div class="footer-ustun">
+                <h4>Ishonch Markazi</h4>
+                <p>Urganch sh., Al-Xorazmiy 110</p>
+                <p>Tel: +998 (62) 228-80-00</p>
+                <p>Email: support@ieltix.uz</p>
+            </div>
+        </div>
+        <div class="footer-pastki">
+            <p>&copy; 2026 IELTIX. Barcha huquqlar himoyalangan. 4-Amaliy ish.</p>
+            <p>UrDU · Dasturiy injiniring kafedrasi</p>
+        </div>
+    </footer>
+
+    <!-- SKRIPTLAR -->
+    <script src="js/data.js"></script>
+    <script src="js/ui.js"></script>
+</body>
+</html>
