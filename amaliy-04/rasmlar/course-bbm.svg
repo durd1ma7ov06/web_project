@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <rect width="400" height="240" fill="#132338" rx="12"/>
+  <path d="M170 70 h60 a10 10 0 0 1 10 10 v50 a10 10 0 0 1 -10 10 h-60 a10 10 0 0 1 -10 -10 v-50 a10 10 0 0 1 10 -10 z" fill="#ffffff" opacity="0.1" stroke="#38bdf8" stroke-width="3"/>
+  <polyline points="180,105 195,118 225,85" fill="none" stroke="#22c55e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="185" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Milliy Sertifikat (BBM)</text>
+  <text x="200" y="208" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">CEFR B2 &amp; C1 Attestatsiya</text>
+</svg>

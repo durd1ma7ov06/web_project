@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <rect width="400" height="240" fill="#1e293b" rx="12"/>
+  <rect x="140" y="65" width="60" height="75" rx="4" fill="#3b82f6" opacity="0.8" transform="rotate(-8 170 102)"/>
+  <rect x="170" y="65" width="60" height="75" rx="4" fill="#ff7a00" opacity="0.8" transform="rotate(6 200 102)"/>
+  <rect x="200" y="65" width="60" height="75" rx="4" fill="#10b981" opacity="0.8" transform="rotate(18 230 102)"/>
+  <text x="200" y="185" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Academic Vocab 5000</text>
+  <text x="200" y="208" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">SRS Flashcard Engine</text>
+</svg>

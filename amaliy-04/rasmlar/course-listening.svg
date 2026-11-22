@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#g4)" rx="12"/>
+  <path d="M160 110 C160 85 175 70 200 70 C225 70 240 85 240 110" stroke="#3b82f6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <rect x="152" y="105" width="16" height="26" rx="8" fill="#ff7a00"/>
+  <rect x="232" y="105" width="16" height="26" rx="8" fill="#ff7a00"/>
+  <path d="M185 110 Q200 120 215 110" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="200" y="185" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Listening Accent Mastery</text>
+  <text x="200" y="208" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">UK, US &amp; Australian Accents</text>
+</svg>

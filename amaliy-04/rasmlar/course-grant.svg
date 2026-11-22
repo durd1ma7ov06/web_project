@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <rect width="400" height="240" fill="#0c1a2e" rx="12"/>
+  <polygon points="200,60 215,85 242,88 222,106 228,133 200,118 172,133 178,106 158,88 185,85" fill="#fbbf24"/>
+  <circle cx="200" cy="97" r="12" fill="#f59e0b"/>
+  <text x="200" y="185" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">UrDU IELTS 7.5+ Grant</text>
+  <text x="200" y="208" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">VIP Mentorship Program</text>
+</svg>

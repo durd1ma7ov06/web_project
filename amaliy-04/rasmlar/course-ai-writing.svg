@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <rect width="400" height="240" fill="#18181b" rx="12"/>
+  <circle cx="200" cy="98" r="36" fill="#6366f1" opacity="0.25"/>
+  <path d="M185 85 L215 85 L200 115 Z" fill="#a855f7"/>
+  <circle cx="190" cy="95" r="4" fill="#ffffff"/>
+  <circle cx="210" cy="95" r="4" fill="#ffffff"/>
+  <path d="M192 112 Q200 118 208 112" stroke="#ff7a00" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="200" y="185" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">IELTS Band 8.0 Corrector</text>
+  <text x="200" y="208" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">AI Essay Feedback</text>
+</svg>
