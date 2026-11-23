@@ -270,13 +270,22 @@ document.addEventListener("DOMContentLoaded", () => {
         parametrlar.className = "modal-parametrlar-royxati";
 
         const liDaraja = document.createElement("li");
-        liDaraja.innerHTML = `<strong>O'quv darajasi:</strong> ${kurs.daraja || "B1 - C1"}`;
+        const strongDaraja = document.createElement("strong");
+        strongDaraja.textContent = "O'quv darajasi: ";
+        liDaraja.append(strongDaraja, kurs.daraja || "B1 - C1");
 
         const liDavr = document.createElement("li");
-        liDavr.innerHTML = `<strong>Davomiyligi:</strong> ${kurs.davomiylik || "4 hafta"}`;
+        const strongDavr = document.createElement("strong");
+        strongDavr.textContent = "Davomiyligi: ";
+        liDavr.append(strongDavr, kurs.davomiylik || "4 hafta");
 
         const liHolat = document.createElement("li");
-        liHolat.innerHTML = `<strong>Qabul holati:</strong> ${kurs.mavjud ? "<span class='yashil-matn'>Ochiq (Joylar mavjud)</span>" : "<span class='qizil-matn'>Yopiq (Guruh to'lgan)</span>"}`;
+        const strongHolat = document.createElement("strong");
+        strongHolat.textContent = "Qabul holati: ";
+        const holatSpan = document.createElement("span");
+        holatSpan.className = kurs.mavjud ? "yashil-matn" : "qizil-matn";
+        holatSpan.textContent = kurs.mavjud ? "Ochiq (Joylar mavjud)" : "Yopiq (Guruh to'lgan)";
+        liHolat.append(strongHolat, holatSpan);
 
         parametrlar.append(liDaraja, liDavr, liHolat);
         tafsilotlarQuti.append(parametrlar);
@@ -298,7 +307,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const arizaHavola = document.createElement("a");
         arizaHavola.href = "aloqa.html";
         arizaHavola.className = "tugma-havola modal-ariza-tugma";
-        arizaHavola.textContent = "Ushbu kursga yozilish &rarr;";
+        arizaHavola.textContent = "Ushbu kursga yozilish →";
         tafsilotlarQuti.append(arizaHavola);
 
         modalKontentKonteyner.append(tafsilotlarQuti);

@@ -180,7 +180,12 @@ document.addEventListener("DOMContentLoaded", () => {
         sevimliTugma.setAttribute("aria-label", "Sevimlilarga qo'shish yoki o'chirish");
 
         // LocalStorage tekshirish (Sevimli yoki yo'qligi)
-        const sevimlilar = JSON.parse(localStorage.getItem("ieltix_sevimlilar") || "[]");
+        let sevimlilar = [];
+        try {
+            sevimlilar = JSON.parse(localStorage.getItem("ieltix_sevimlilar") || "[]");
+        } catch {
+            sevimlilar = [];
+        }
         const sevimlimi = sevimlilar.includes(kurs.id);
         sevimliTugma.textContent = sevimlimi ? "❤️" : "🤍";
         if (sevimlimi) sevimliTugma.classList.add("faol-sevimli");
